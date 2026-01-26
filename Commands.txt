@@ -1,0 +1,100 @@
+> Clone:
+>> git clone https://github.com/NitishVarma-M/DemoRepo_01.git
+
+>  Status:
+>> git status
+
+> status_1:
+> Create a sample file in "DemoRepo_01". Example: TestCode_01.txt
+> a New symbol will shown "U" --> Untracked File.
+
+> status_2: Modified
+> An existing file was updated. This will be shown as "M".
+
+> status_3: Staged
+> Ready to be commited. This is the status after git add is executed before executing the "commit" command.
+
+>> multiple ways to execute git add:
+> git add . --> used to add all the files.
+> git add file_name --> used to add specific file.
+
+>> Commit:
+> git commit -m "Message"
+> -m indicates message needs to be added.
+
+>> git push
+>> pushes all the commited changes to remote (Github portal.)
+
+>> init Command:
+> used to create a new git repo from terminal.
+
+> git init                          : used to create local folder into the repo.
+> git remote add origin <"link">.   : used to add locally created repo (folder) to the repo created in GitHub portal (Remote)
+> git remote -v                     : used to validate if the local repo is correctly integrated with main repo.
+> git branch                        : shows the branch in which your present.
+> git branch -m main                : Rename the master branch.
+> git push origin master            : pushs the code to main repo(cloud) to the origin branch mentioned.
+
+
+
+>> whenever new repo is created a default Master branch is created.
+
+>> Workflow:
+Github(Remote) --> Clone --> Add --> commit --> push
+
+>> Branch:
+1 master Branch --> can create multiple branchs from main branch.
+
+> git branch                    : Name of the branch your in.
+> git checkout branchname       : To Navigate to the branch you want to access.
+> git checkout -b <new_branch>. : to create a new branch in the repo. 
+> git branch -d <branch_name>.  : to delete the branch.
+
+git branch -m NBranch1 main
+git fetch origin
+git branch -u origin/main main
+git remote set-head origin -a
+
+> Branching Flow:
+-------------------------------------------------------------
+
+>> To create new Branch from master Branch:
+-------------------------------------------------------------
+> git checkout -b Branch_01
+
+>> To push newly created updates in Branch_01 to Repo.
+-------------------------------------------------------------
+
+> Add new file: Branch01_Testfile.txt
+> git add .
+> git commit -m "New Branch01 file created"
+> git push origin Branch_01
+
+>> To push code updates from Branch_01 to Branch_02
+-------------------------------------------------------------
+
+> git checkout Branch_02
+> git pull origin Branch_01
+> git push origin Branch_02
+
+>> Merge Conflicts:
+---------------------------------------------------------
+> git merge master
+
+
+>> Reset commands:
+---------------------------------------------------------
+> git reset          : all files will be pushed to modified.
+> git reset filename : only specific file will be pushed to modified.
+> git reset HEAD~1   : Recent commited is reverted back to orginal.
+> git log            : gives details of all the commits.
+> git reset --hard <logid> : will go back to previous code version.
+
+
+>> Fork : a rough copy of the project.
+---------------------------------------------------------
+
+
+
+
+
