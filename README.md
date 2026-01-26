@@ -1,4 +1,4 @@
-# Github_Basics
+# Github Basics
 ## What is Github ?
 ### --> GitHub is like social media for code.
 ### --> It stores your Git repos in cloud.
